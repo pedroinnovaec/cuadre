@@ -1,0 +1,62 @@
+/* Cuadre: tokens de marca. Fuente única de colores, tipografía y medidas. Ver BRAND.md (justificación y contrastes). */
+@import '@fontsource-variable/josefin-sans';
+
+:root {
+  /* Estructura y texto: marino */
+  --marino: #003B87;
+  --marino-oscuro: #00296B;     /* final del degradado del hero; naranja sobre él = 4,78:1 */
+  --tinta: #0A1F44;             /* texto principal: 15,3:1 sobre papel */
+  --tinta-suave: #3A4E74;       /* texto secundario */
+  --marino-fondo: #E7EEF9;      /* fondos suaves de estructura */
+
+  /* Papel y líneas */
+  --papel: #F5F8FD;
+  --superficie: #FFFFFF;
+  --linea: #D3DEF0;             /* solo decorativa */
+  --linea-fuerte: #6580AA;      /* bordes de campos: ≥ 3:1 sobre blanco */
+
+  /* Acción y foco: naranja (el texto sobre naranja es SIEMPRE tinta, nunca blanco) */
+  --naranja: #FF6A00;
+  --naranja-fuerte: #E65F00;
+  --naranja-texto: #B34600;     /* texto naranja seguro sobre claro y sobre naranja-fondo */
+  --naranja-fondo: #FFF0E3;
+
+  /* Ruta Relación de dependencia: azul */
+  --azul: #139ED4;
+  --azul-texto: #0A6A92;
+  --azul-fondo: #E6F4FB;
+
+  /* Ruta Empresa propia: ámbar a naranja quemado */
+  --ambar: #FDB731;
+  --ambar-oscuro: #C24E00;
+
+  /* Estados: el color nunca va solo (siempre icono + texto) */
+  --bien: #5C8A00;        --bien-texto: #03613D;      --bien-fondo: #EEF6D6;
+  --atencion: #C24E00;    --atencion-texto: #8F3A00;  --atencion-fondo: #FFF0E3;
+  --peligro: #B3141F;     --peligro-texto: #8C0F18;   --peligro-fondo: #FCE8E9;
+
+  /* Cabecera, hero y resultado: por defecto marino; en «Mi negocio» se redefinen en entorno.css */
+  --cab-a: var(--marino);
+  --cab-b: var(--marino-oscuro);
+  --clave: var(--naranja);      /* palabra clave y resultado grande sobre la cabecera */
+  --velo: rgb(0 41 107 / .45);
+  --sombra-color: 0 41 107;
+
+  /* Medidas */
+  --radio: 16px;
+  --radio-s: 12px;
+  --tactil: 52px;
+  --nav-h: 72px;
+  --sombra: 0 1px 2px rgb(var(--sombra-color) / .07), 0 6px 16px rgb(var(--sombra-color) / .06);
+  --cuadricula: linear-gradient(rgb(255 255 255 / .06) 1px, transparent 1px) 0 0 / 28px 28px, linear-gradient(90deg, rgb(255 255 255 / .06) 1px, transparent 1px) 0 0 / 28px 28px;
+  --cuadricula-color: 19 158 212;
+  --cuadricula-papel: linear-gradient(rgb(var(--cuadricula-color) / .09) 1px, transparent 1px) 0 0 / 32px 32px, linear-gradient(90deg, rgb(var(--cuadricula-color) / .09) 1px, transparent 1px) 0 0 / 32px 32px;
+
+  font-family: 'Josefin Sans Variable', 'Josefin Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 87.5%;             /* 14 px base; el usuario lo cambia en /perfil (data-letra) */
+  font-variant-numeric: lining-nums tabular-nums;
+  color: var(--tinta);
+  background: var(--papel);
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+}

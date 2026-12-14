@@ -1,0 +1,97 @@
+/* Cuadre: versión de computadora (≥ 1024 px). Solo se redefine la estructura:
+   el diseño de celular (menos de 1024 px) queda exactamente como está. */
+@media (min-width: 1024px) {
+  :root { --lado-w: 236px; --cab-h: 64px; }
+  .app { max-width: none; margin: 0; display: grid; grid-template-columns: var(--lado-w) minmax(0, 1fr); grid-template-rows: auto 1fr auto; padding-bottom: 0; min-height: 100vh; }
+  .marca { grid-column: 1 / -1; padding: .5rem 1.75rem; min-height: var(--cab-h); }
+  .selector-entorno { max-width: 300px; margin-left: auto; margin-right: auto; }
+  .marca-lema { display: none; }
+
+  /* Menú lateral en lugar de la barra inferior */
+  .nav { position: sticky; top: var(--cab-h); left: auto; right: auto; bottom: auto; transform: none; max-width: none; height: calc(100vh - var(--cab-h)); grid-column: 1; grid-row: 2 / span 2; align-self: start; display: flex; flex-direction: column; justify-content: flex-start; gap: .35rem; padding: 1.25rem .9rem; border: 0; border-right: 1px solid var(--linea); border-radius: 0; background: var(--superficie); }
+  .nav a, .nav-boton { flex-direction: row; justify-content: flex-start; gap: .8rem; min-height: 52px; padding: .5rem .9rem; font-size: 1rem; border-radius: 14px; text-align: left; width: 100%; }
+  .nav a:hover, .nav-boton:hover { background: var(--marino-fondo); }
+  .nav .activo { background: var(--marino-fondo); }
+  .nav .activo::before { top: 22%; bottom: 22%; left: 0; right: auto; width: 5px; height: auto; border-radius: 0 5px 5px 0; }
+  .menu-calc { left: calc(var(--lado-w) + .75rem); right: auto; bottom: 1.25rem; width: 380px; max-width: calc(100vw - var(--lado-w) - 1.5rem); margin: 0; }
+  .toasts { left: calc(var(--lado-w) + 1rem); right: 1rem; bottom: 1.25rem; max-width: 520px; margin: 0; }
+
+  main { grid-column: 2; padding: 1.5rem 2rem 1.5rem; gap: 1.25rem; width: 100%; max-width: 1480px; margin: 0 auto; }
+  .pie { grid-column: 2; padding: 0 2rem 1.5rem; max-width: 1480px; width: 100%; margin: 0 auto; }
+  h1 { font-size: 2rem; }
+
+  /* Ruta: cabecera horizontal y dos columnas (resumen | camino de niveles) */
+  .hero { flex-direction: row; align-items: center; justify-content: space-between; gap: 1.5rem; padding: 1.4rem 2rem; }
+  .hero h1 { font-size: 2.8rem; }
+  .hero .kicker { order: -1; }
+  .tabs-lista { max-width: 760px; }
+  .tabpanel { display: grid; grid-template-columns: minmax(300px, 4fr) minmax(0, 7fr); gap: 1.25rem 2rem; align-items: start; }
+  .tabpanel > * { grid-column: 1; }
+  .tabpanel > .camino { grid-column: 2; grid-row: 1 / span 8; }
+  .camino { padding: .5rem .5rem 0 0; }
+
+  /* Pantalla de nivel: la tira Mira → Dibuja → Calcula en una sola fila */
+  .nivel-visual { gap: 1.1rem; }
+  .nivel-hero { padding-left: 1.6rem; padding-right: 1.6rem; }
+  .nivel-hero h1 { font-size: 2.2rem; }
+  .btn.btn-nivel { width: auto; align-self: flex-start; min-width: 340px; }
+  .tira-lista { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1.15fr); align-items: stretch; gap: 0 .35rem; }
+  .tira-lista .paso { display: flex; flex-direction: column; }
+  .tira-lista .paso .lienzo, .tira-lista .paso .mira { flex: 1; display: grid; place-items: center; }
+  .tira-flecha { align-items: center; padding: 0; }
+  .tira-flecha svg { transform: rotate(-90deg); }
+  .cuenta-fila { font-size: 1.6rem; }
+  .cuenta-res { font-size: 3rem; }
+  .nav-iconos { max-width: 760px; width: 100%; }
+  .panel-prueba { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); column-gap: 1.25rem; align-items: start; }
+  .panel-prueba > * { grid-column: 1 / -1; }
+  .panel-prueba > .campo { grid-column: auto; }
+
+  /* Pantallas con varias tarjetas: se reparten en columnas */
+  .rejilla { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
+  .rejilla-gastos { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+  .lado-a-lado { gap: 1rem; }
+}
+
+@media (min-width: 1500px) {
+  main, .pie { max-width: 1680px; }
+}
+@media (min-width: 1024px) {
+  .tab.tab-visual { min-height: 120px; padding: .8rem .5rem .9rem; }
+}
+
+/* Envoltorios de columnas: en celular desaparecen (el orden y el espaciado no cambian). */
+.dos-col, .col-a, .col-b { display: contents; }
+@media (min-width: 1024px) {
+  .dos-col { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.25rem 2rem; align-items: start; }
+  .col-a, .col-b { display: flex; flex-direction: column; gap: 1rem; min-width: 0; }
+  /* Calculadoras y pantallas de dos bloques: lado a lado */
+  main[data-pagina='equilibrio'], main[data-pagina='flujo'], main[data-pagina='precio'], main[data-pagina='roi'], main[data-pagina='compras'], main[data-pagina='agenda'], main[data-pagina='perfil'], main[data-pagina='diagnostico'] { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.25rem 2rem; align-items: start; align-content: start; }
+  main[data-pagina] > .pagina-cab, main[data-pagina] > .ag-acciones { grid-column: 1 / -1; }
+  main[data-pagina='aprende'] > .lista-lecciones { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: .75rem 1rem; }
+}
+
+/* Aportes y Decide (celular y escritorio) */
+.beneficios, .aporte-reqs { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: .5rem; }
+.beneficio { background: var(--superficie); border: 1px solid var(--linea); border-radius: var(--radio); }
+.beneficio > button { width: 100%; display: grid; grid-template-columns: 44px 1fr 20px; gap: .7rem; align-items: center; text-align: left; font: inherit; background: none; border: 0; padding: .6rem .75rem; min-height: 56px; cursor: pointer; color: var(--tinta); }
+.beneficio .ayuda { display: block; }
+.beneficio-ico { width: 44px; height: 44px; border-radius: 12px; background: var(--marino); color: var(--naranja); display: grid; place-items: center; }
+.beneficio-detalle { padding: 0 .9rem .8rem 4rem; }
+.aporte-req { display: grid; grid-template-columns: 40px 1fr; gap: .6rem; align-items: center; padding: .55rem .7rem; border-radius: var(--radio-s); border: 2px solid var(--linea); }
+.aporte-req .ayuda { display: block; }
+.aporte-req-ico { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: var(--marino-fondo); color: var(--marino); }
+.aporte-req.ok { border-color: var(--bien); } .aporte-req.ok .aporte-req-ico { background: var(--bien-fondo); color: var(--bien-texto); }
+.aporte-req.falta { border-color: var(--atencion); } .aporte-req.falta .aporte-req-ico { background: var(--atencion-fondo); color: var(--atencion-texto); }
+.temas-decide { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; }
+.temas-decide button { font: inherit; font-weight: 700; display: flex; flex-direction: column; align-items: center; gap: .3rem; text-align: center; padding: .7rem .4rem; min-height: 88px; background: #fff; color: var(--tinta); border: 2px solid var(--linea-fuerte); border-radius: 18px; cursor: pointer; }
+.temas-decide button.activo { background: var(--marino-fondo); border-color: var(--marino); box-shadow: inset 0 -5px 0 var(--naranja); color: var(--marino); }
+.decision { text-align: center; }
+.decision-icono { margin: 0; display: inline-grid; place-items: center; width: 64px; height: 64px; border-radius: 50%; background: var(--marino-fondo); color: var(--marino); }
+.decision .rejilla { text-align: left; }
+.asesor-cab { display: flex; gap: .7rem; align-items: center; margin-bottom: .5rem; }
+.asesor-cab p { margin: 0; }
+.ia-propia { margin-top: .8rem; }
+.ia-propia summary { cursor: pointer; font-weight: 700; color: var(--marino); min-height: 44px; display: flex; align-items: center; }
+textarea { font: inherit; width: 100%; border: 2px solid var(--linea-fuerte); border-radius: var(--radio-s); padding: .6rem; background: #fff; color: var(--tinta); }
+@media (max-width: 420px) { .nav a, .nav-boton { font-size: .85rem; } }

@@ -1,0 +1,154 @@
+/* Capa visual de los niveles: diagramas, tarjetas de ruta y nodos. Los colores salen de las variables --n-* de cada nivel. */
+.figura { margin: 0; }
+.dg { width: 100%; height: auto; display: block; overflow: visible; font-family: inherit; }
+.dg text { font-family: inherit; font-weight: 700; font-variant-numeric: tabular-nums; }
+.dg .dg-fuerte { font-weight: 900; }
+.dg text { paint-order: stroke; stroke: var(--n-fondo); stroke-width: 4px; stroke-linejoin: round; }
+.dg-blanco { fill: #fff; stroke: var(--n-borde); stroke-width: 1.5; }
+.dg-texto-n { fill: var(--tinta); }
+.dg-acento { fill: var(--n-acento); }
+.dg-acento-suave { fill: var(--n-fondo); stroke: var(--n-borde); stroke-width: 1.5; }
+.dg-fondo-suave { fill: var(--n-fondo); }
+.dg-borde { stroke: var(--n-borde); stroke-width: 2; }
+.dg-borde-fuerte { stroke: var(--n-texto); stroke-width: 2.5; }
+.dg-borde-tenue { stroke: var(--n-borde); stroke-width: 1.5; stroke-dasharray: 4 3; }
+.dg-borde-alerta { stroke: var(--peligro); stroke-width: 3; }
+.dg-linea { stroke: var(--linea-fuerte); stroke-width: 2; fill: none; }
+.dg-linea-fuerte { stroke: var(--tinta); stroke-width: 2; fill: none; }
+.dg-linea-ingreso { stroke: var(--n-borde); stroke-width: 5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.dg-linea-costo { stroke: var(--tinta); stroke-width: 3.5; fill: none; stroke-dasharray: 8 6; stroke-linecap: round; }
+.dg-flecha { stroke: var(--n-texto); stroke-width: 3.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.dg-marca { fill: var(--tinta); stroke: #fff; stroke-width: 2; }
+.dg-trazo { fill: none; stroke: var(--n-texto); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.dg-trazo-claro { fill: none; stroke: #fff; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.dg-persona-llena { fill: var(--n-acento); stroke: var(--n-texto); }
+.dg-persona-vacia { stroke-dasharray: 2.5 2.5; opacity: .6; }
+.dg-moneda { fill: var(--naranja); stroke: var(--tinta); stroke-width: 1.8; }
+.dg-costo { fill: var(--marino-fondo); stroke: var(--tinta); stroke-width: 2; }
+.dg-iva { fill: #fff; }
+
+/* Cabecera y pantalla de nivel */
+.nivel-visual { display: flex; flex-direction: column; gap: .9rem; }
+.chip-hecho { display: inline-flex; align-items: center; gap: .25rem; font-weight: 800; font-size: .85rem; padding: .2rem .6rem; border-radius: 999px; background: var(--bien-fondo); color: var(--bien-texto); border: 1.5px solid var(--bien); }
+.panel-prueba { background: #fff; border: 2px solid var(--n-borde); border-radius: 18px; padding: .8rem .9rem .3rem; }
+.panel-prueba .campo { margin-bottom: .7rem; }
+.cargas-ctl { display: flex; align-items: center; gap: .7rem; margin-bottom: .7rem; }
+.cargas-ctl .btn { min-width: 48px; padding: .4rem; font-size: 1.4rem; }
+.cargas-ctl output { font-size: 1.5rem; font-weight: 900; min-width: 2ch; text-align: center; }
+.panel-prueba .lista-enlaces { margin: 0 0 .7rem; }
+.profundizar { display: flex; flex-direction: column; gap: .8rem; padding-top: .3rem; border-top: 3px dashed var(--linea-fuerte); }
+.nav-iconos { display: flex; justify-content: space-between; gap: .6rem; }
+.nav-iconos .btn { flex: 0 0 auto; min-width: 64px; }
+.nav-iconos .espacio { flex: 1; }
+
+/* Empresa 0: papeles */
+.papeles { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
+.papel { font: inherit; position: relative; display: flex; flex-direction: column; align-items: center; gap: .3rem; padding: 1.2rem .5rem 1rem; min-height: 150px; background: #fff; border: 3px dashed var(--n-borde); border-radius: 20px; cursor: pointer; color: var(--tinta); }
+.papel-on { border-style: solid; background: var(--n-fondo); }
+.papel-nombre { font-size: 1.3rem; font-weight: 900; }
+.papel-marca { position: absolute; top: .6rem; right: .6rem; width: 38px; height: 38px; border-radius: 50%; border: 3px solid var(--n-borde); background: #fff; display: grid; place-items: center; }
+.papel-on .papel-marca { background: var(--n-texto); border-color: var(--n-texto); }
+
+/* Ruta: tarjetas de las dos rutas */
+.tabs-lista { gap: .7rem; }
+.tab.tab-visual { align-items: center; text-align: center; padding: .8rem .5rem .9rem; min-height: 150px; gap: .35rem; justify-content: center; }
+.tab.tab-visual strong { font-size: 1.15rem; justify-content: center; align-items: center; }
+.tab.tab-visual strong::before { display: none; }
+.tab-pic { width: 76px; height: 76px; display: grid; place-items: center; background: var(--ruta-fondo); border: 2.5px solid var(--ruta-borde); border-radius: 50%; color: var(--ruta-texto); }
+.tab-pic .dg-trazo { stroke: var(--ruta-texto); }
+.tab.ruta-empresa .tab-pic { border-radius: 0; border: 0; clip-path: polygon(25% 3%, 75% 3%, 100% 50%, 75% 97%, 25% 97%, 0 50%); background: var(--ruta-acento); }
+.tab.ruta-empresa .tab-pic .dg-trazo { stroke: var(--ruta-sobre); }
+.tab.tab-visual > .puntos { padding-left: 0; }
+.puntos { display: flex; gap: 4px; flex-wrap: wrap; justify-content: center; max-width: 140px; }
+.puntos i { width: 11px; height: 11px; border-radius: 50%; border: 2px solid var(--ruta-borde); background: #fff; display: block; }
+.tab.ruta-empresa .puntos i { border-radius: 2px; transform: rotate(45deg) scale(.85); }
+.puntos i.on { background: var(--ruta-acento); }
+
+/* Ruta: nodos */
+.nodo-link { display: flex; align-items: center; gap: .7rem; text-decoration: none; color: var(--tinta); padding: .6rem .7rem; min-height: 76px; }
+.nodo-link:hover { background: #fff; }
+.nodo-card.nodo-link { background: var(--n-fondo); }
+.nodo-ico-grande { width: 58px; height: 58px; border-radius: 16px; background: #fff; border: 2px solid var(--n-borde); color: var(--n-texto); display: grid; place-items: center; flex: none; }
+.nodo-nombre { font-size: 1.15rem; }
+.nodo-rango { display: inline-flex; align-items: center; gap: .3rem; font-size: .9rem; font-weight: 800; color: var(--n-texto); }
+.nodo-estado { display: flex; flex-direction: column; align-items: center; gap: .25rem; flex: none; min-width: 34px; }
+.sello-ico { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; border: 2.5px solid var(--n-borde); background: #fff; color: var(--n-texto); }
+.sello-ico.hecho { background: var(--n-texto); border-color: var(--n-texto); color: #fff; }
+.sello-ico.curso { background: var(--naranja); border-color: var(--tinta); color: var(--tinta); }
+.chip-aqui { display: inline-flex; align-items: center; gap: .2rem; font-size: .85rem; font-weight: 900; background: var(--tinta); color: #fff; padding: .1rem .5rem; border-radius: 999px; }
+.sueldo-cta.compacto { min-height: 64px; }
+.sueldo-cta.compacto strong { font-size: 1.4rem; }
+.hito-solo { display: flex; align-items: center; gap: .5rem; padding: 0 0 .8rem 0; font-weight: 900; color: var(--tinta); }
+
+/* ───── v4: cabecera de nivel, tira «Del sobre al número», ilustraciones ───── */
+.nivel-hero { background: var(--cuadricula), linear-gradient(160deg, var(--cab-a), var(--cab-b)); color: #fff; border-radius: 24px; padding: .8rem 1rem 1.15rem; display: flex; flex-wrap: wrap; align-items: center; gap: .55rem .7rem; }
+.nivel-hero h1 { margin: 0; flex: 1; min-width: 0; font-size: 1.7rem; line-height: 1.1; color: #fff; }
+.nivel-hero .insignia { box-shadow: 0 0 0 3px #fff; }
+.nivel-hero .frase { flex-basis: 100%; margin: .2rem 0 0; font-size: 1.2rem; font-weight: 600; line-height: 1.3; color: #fff; text-wrap: balance; }
+.volver-ico { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: #fff; border: 0; color: var(--marino); flex: none; }
+.btn.btn-nivel { width: 100%; font-size: 1.15rem; min-height: 56px; }
+.btn.btn-nivel-sec { background: #fff; color: var(--marino); border-color: var(--marino); box-shadow: 0 3px 0 var(--marino); }
+.btn.btn-nivel-sec:hover { background: var(--marino-fondo); }
+
+.tira-lista { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.paso { background: #fff; border: 2px solid var(--n-borde); border-radius: 22px; padding: .75rem .8rem .9rem; box-shadow: var(--sombra); }
+.paso-cab { display: flex; align-items: center; gap: .55rem; margin: 0 0 .55rem; }
+.paso-num { width: 34px; height: 34px; border-radius: 50%; background: var(--n-acento); color: var(--n-sobre); font-weight: 700; font-size: 1.15rem; display: grid; place-items: center; flex: none; line-height: 1; }
+.ruta-empresa .paso-num { border-radius: 0; clip-path: polygon(25% 4%, 75% 4%, 100% 50%, 75% 96%, 25% 96%, 0 50%); width: 38px; height: 38px; }
+.paso .kicker { margin: 0; font-size: 1rem; letter-spacing: .16em; color: var(--n-texto); }
+.paso .lienzo, .paso .mira { background: var(--n-fondo); border-radius: 16px; }
+.paso .lienzo { padding: .5rem; border: 0; }
+.paso .mira { padding: .5rem .3rem; }
+.tira-flecha { display: flex; justify-content: center; padding: .25rem 0; }
+.flecha-fondo { fill: var(--naranja); stroke: var(--tinta); stroke-width: 1.5; }
+.flecha-trazo { fill: none; stroke: var(--tinta); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.paso-calcula { background: var(--cuadricula), linear-gradient(160deg, var(--cab-a), var(--cab-b)); border-color: var(--cab-b); color: #fff; }
+.paso-calcula .kicker { color: #fff; }
+.paso-calcula .paso-num { background: var(--naranja); color: var(--tinta); }
+.cuenta { margin: .2rem 0 0; }
+.cuenta-fila { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 .5rem; font-size: 1.9rem; font-weight: 700; line-height: 1.25; }
+.cuenta-op { color: #fff; opacity: .85; }
+.cuenta-num sup { font-size: .55em; }
+.cuenta-res { display: block; font-size: 3.4rem; font-weight: 700; line-height: 1.05; color: var(--clave); }
+.cuenta-demo { margin: .4rem 0 0; }
+
+.il-papel { fill: #fff; stroke: var(--tinta); stroke-width: 2.5; stroke-linejoin: round; }
+.il-acento { fill: var(--n-acento); stroke: var(--tinta); stroke-width: 2.5; stroke-linejoin: round; }
+.il-suave { fill: color-mix(in srgb, var(--n-acento) 24%, #fff); stroke: var(--tinta); stroke-width: 2.5; stroke-linejoin: round; }
+.il-moneda { fill: var(--ambar); stroke: var(--tinta); stroke-width: 2.5; }
+.il-linea { fill: none; stroke: var(--tinta); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.il-fino { stroke-width: 2; } .il-grueso { stroke-width: 4.5; }
+.il-punteado { stroke-dasharray: 1 8; stroke-width: 4; }
+.il-suelo { stroke: var(--n-borde); }
+.il-claro { stroke: #fff; stroke-width: 4; }
+.il-claro-n { stroke: var(--n-texto); }
+.il-texto { font-size: 30px; font-weight: 700; fill: var(--tinta); stroke: none; font-family: inherit; }
+@media (prefers-reduced-motion: no-preference) { .paso { transition: box-shadow .15s; } }
+
+/* Tarjetas de ruta (pantalla Ruta) */
+.tab.tab-visual { background: var(--ruta-fondo); border: 3px solid var(--ruta-borde); border-radius: 22px; min-height: 176px; padding: 1rem .5rem 1.1rem; gap: .45rem; }
+.tab.tab-visual strong { font-size: 1.3rem; }
+.tab.tab-visual[aria-selected='true'] { box-shadow: 0 0 0 3px var(--marino), var(--sombra); border-color: var(--marino); }
+.tab.tab-visual[aria-selected='true']::after { content: ''; position: absolute; top: 8px; right: 8px; width: 26px; height: 26px; border-radius: 50%; background: var(--marino) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / 16px no-repeat; }
+.tab-pic { width: 88px; height: 88px; background: #fff; }
+.tab-pic svg { width: 56px; height: 56px; }
+.tab.ruta-empresa .tab-pic { background: var(--ruta-acento); }
+.nodo-card.nodo-link { flex-direction: row; align-items: center; gap: .8rem; }
+.nodo-ico-grande { width: 64px; height: 64px; }
+.nodo-texto { align-items: flex-start; text-align: left; }
+.nodo-nombre { font-size: 1.25rem; }
+.cuenta-op { font-family: system-ui, 'Segoe UI', Roboto, sans-serif; font-weight: 700; }
+.pie { padding: 0 1rem 1rem; }
+
+/* Adivina antes de ver */
+.adivina { display: flex; flex-direction: column; gap: .5rem; }
+.adivina .cuenta-fila { margin: 0; }
+.adivina-q { color: var(--clave); }
+.adivina-t { margin: 0; font-size: 1.25rem; font-weight: 700; color: #fff; }
+.adivina-opciones { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; }
+.adivina-op { min-height: 60px; padding: .4rem .3rem; font-size: 1.15rem; box-shadow: 0 3px 0 var(--naranja-texto); }
+.btn.adivina-ver { color: #fff; align-self: flex-start; min-height: 44px; }
+.adivina-fb { display: flex; align-items: center; gap: .4rem; margin: .5rem 0 0; font-weight: 800; background: #fff; color: var(--tinta); border-radius: 999px; padding: .3rem .8rem; width: fit-content; }
+.adivina-fb.acierto { color: var(--bien-texto); }
+.adivina-fb.intento { color: var(--tinta); }
+@media (prefers-reduced-motion: no-preference) { .adivina-fb { animation: toast-in .25s ease-out; } }

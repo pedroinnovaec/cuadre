@@ -1,0 +1,329 @@
+{
+ "generado": "2026-12-14",
+ "agente": "cuadre-disenador",
+ "alcance": "PROPUESTA, no aplicada a la app",
+ "tinta": "#0E1F22",
+ "metodo": "Luminancia relativa WCAG 2.x. Acento oscurecido hasta >=4,6:1 contra blanco; texto de nivel oscurecido hasta >=7:1 contra su fondo suave.",
+ "nota_acento_tinta": "Un color no puede dar 4,5:1 a la vez contra blanco y contra tinta #0E1F22 (se necesita luminancia <=0,18 y >=0,23). Decisión: acento sobre blanco >=4,5 (texto blanco sobre acento, acento como texto sobre blanco); contra tinta se usa solo como elemento gráfico (>=3:1 requerido, ver razones) y NUNCA como texto: sobre tinta se usa el fondo suave.",
+ "rutas": {
+  "dependencia": {
+   "nombre": "Relación de dependencia",
+   "familia": "turquesa a azul, tonos fríos (170 a 220 grados)",
+   "forma_numero": "circulo",
+   "niveles": [
+    {
+     "nivel": 0,
+     "acento": "#157F6D",
+     "fondo": "#EBFAF7",
+     "texto": "#0F5C4F",
+     "contraste": {
+      "texto_sobre_fondo": 7.34,
+      "texto_sobre_blanco": 7.88,
+      "acento_sobre_blanco": 4.9,
+      "acento_sobre_tinta": 3.46,
+      "acento_sobre_fondo": 4.56,
+      "blanco_sobre_acento": 4.9
+     },
+     "icono_nombre": "libro-abierto",
+     "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 6v13M12 6C10 4.5 6 4.5 3 5v13c3-.5 7-.5 9 1 2-1.5 6-1.5 9-1V5c-3-.5-7-.5-9 1z\"/></svg>"
+    },
+    {
+     "nivel": 1,
+     "acento": "#157F7C",
+     "fondo": "#EBFAF9",
+     "texto": "#0F5C5A",
+     "contraste": {
+      "texto_sobre_fondo": 7.25,
+      "texto_sobre_blanco": 7.78,
+      "acento_sobre_blanco": 4.82,
+      "acento_sobre_tinta": 3.52,
+      "acento_sobre_fondo": 4.49,
+      "blanco_sobre_acento": 4.82
+     },
+     "icono_nombre": "balanza-cero",
+     "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 4v16M6 20h12M5 8h14M5 8l-2.5 6a2.5 2.5 0 0 0 5 0zM19 8l-2.5 6a2.5 2.5 0 0 0 5 0z\"/></svg>"
+    },
+    {
+     "nivel": 2,
+     "acento": "#17818C",
+     "fondo": "#EBF8FA",
+     "texto": "#105C65",
+     "contraste": {
+      "texto_sobre_fondo": 7.06,
+      "texto_sobre_blanco": 7.66,
+      "acento_sobre_blanco": 4.61,
+      "acento_sobre_tinta": 3.68,
+      "acento_sobre_fondo": 4.25,
+      "blanco_sobre_acento": 4.61
+     },
+     "icono_nombre": "familia",
+     "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"8\" cy=\"7\" r=\"2.5\"/><circle cx=\"17\" cy=\"9\" r=\"2\"/><path d=\"M3 20v-3a5 5 0 0 1 10 0v3M15 20v-2.5a3.5 3.5 0 0 1 6 0V20\"/></svg>"
+    },
+    {
+     "nivel": 3,
+     "acento": "#197C9A",
+     "fondo": "#EBF6FA",
+     "texto": "#12586E",
+     "contraste": {
+      "texto_sobre_fondo": 7.21,
+      "texto_sobre_blanco": 7.93,
+      "acento_sobre_blanco": 4.78,
+      "acento_sobre_tinta": 3.55,
+      "acento_sobre_fondo": 4.35,
+      "blanco_sobre_acento": 4.78
+     },
+     "icono_nombre": "regalo",
+     "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"9\" width=\"18\" height=\"4\" rx=\"1\"/><path d=\"M5 13v7h14v-7M12 9v11M12 9S10 4 7.5 5.5 9 9 12 9zm0 0s2-5 4.5-3.5S15 9 12 9z\"/></svg>"
+    },
+    {
+     "nivel": 4,
+     "acento": "#1D7AAF",
+     "fondo": "#EBF4FA",
+     "texto": "#14557B",
+     "contraste": {
+      "texto_sobre_fondo": 7.21,
+      "texto_sobre_blanco": 8.03,
+      "acento_sobre_blanco": 4.71,
+      "acento_sobre_tinta": 3.6,
+      "acento_sobre_fondo": 4.23,
+      "blanco_sobre_acento": 4.71
+     },
+     "icono_nombre": "grafico-linea",
+     "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3v18h18M7 15l4-4 3 3 6-7\"/><path d=\"M16 7h4v4\"/></svg>"
+    },
+    {
+     "nivel": 5,
+     "acento": "#2078C5",
+     "fondo": "#EBF3FA",
+     "texto": "#155084",
+     "contraste": {
+      "texto_sobre_fondo": 7.46,
+      "texto_sobre_blanco": 8.36,
+      "acento_sobre_blanco": 4.61,
+      "acento_sobre_tinta": 3.68,
+      "acento_sobre_fondo": 4.11,
+      "blanco_sobre_acento": 4.61
+     },
+     "icono_nombre": "carpeta-recibo",
+     "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"/><path d=\"M8 13h8M8 16h5\"/></svg>"
+    },
+    {
+     "nivel": 6,
+     "acento": "#2170CA",
+     "fondo": "#EBF2FA",
+     "texto": "#154984",
+     "contraste": {
+      "texto_sobre_fondo": 8.03,
+      "texto_sobre_blanco": 9.06,
+      "acento_sobre_blanco": 4.96,
+      "acento_sobre_tinta": 3.42,
+      "acento_sobre_fondo": 4.4,
+      "blanco_sobre_acento": 4.96
+     },
+     "icono_nombre": "escalera",
+     "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 20h5v-4h5v-4h5V8h3M3 20h18\"/><path d=\"M18 4v4\"/></svg>"
+    },
+    {
+     "nivel": 7,
+     "acento": "#2164CA",
+     "fondo": "#EBF1FA",
+     "texto": "#154184",
+     "contraste": {
+      "texto_sobre_fondo": 8.72,
+      "texto_sobre_blanco": 9.9,
+      "acento_sobre_blanco": 5.61,
+      "acento_sobre_tinta": 3.02,
+      "acento_sobre_fondo": 4.94,
+      "blanco_sobre_acento": 5.61
+     },
+     "icono_nombre": "escudo-asesor",
+     "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z\"/><path d=\"M9 12l2 2 4-4\"/></svg>"
+    }
+   ]
+  },
+  "empresa": {
+   "nombre": "Empresa propia",
+   "familia": "ámbar a terracota, tonos cálidos (50 a 16 grados)",
+   "forma_numero": "hexagono",
+   "niveles": [
+    {
+     "nivel": 0,
+     "acento": "#887411",
+     "fondo": "#FAF7EB",
+     "texto": "#5F510C",
+     "contraste": {
+      "texto_sobre_fondo": 7.33,
+      "texto_sobre_blanco": 7.87,
+      "acento_sobre_blanco": 4.61,
+      "acento_sobre_tinta": 3.68,
+      "acento_sobre_fondo": 4.3,
+      "blanco_sobre_acento": 4.61
+     },
+     "icono_nombre": "documento-ruc",
+     "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 3h9l4 4v14H6z\"/><path d=\"M15 3v4h4M9 12h7M9 16h5\"/></svg>"
+    },
+    {
+     "nivel": 1,
+     "acento": "#916F12",
+     "fondo": "#FAF6EB",
+     "texto": "#68500D",
+     "contraste": {
+      "texto_sobre_fondo": 7.09,
+      "texto_sobre_blanco": 7.66,
+      "acento_sobre_blanco": 4.68,
+      "acento_sobre_tinta": 3.62,
+      "acento_sobre_fondo": 4.33,
+      "blanco_sobre_acento": 4.68
+     },
+     "icono_nombre": "etiqueta-precio",
+     "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 12V4h8l10 10-8 8z\"/><circle cx=\"7.5\" cy=\"8.5\" r=\"1.3\"/></svg>"
+    },
+    {
+     "nivel": 2,
+     "acento": "#9A6913",
+     "fondo": "#FAF4EB",
+     "texto": "#6D4A0D",
+     "contraste": {
+      "texto_sobre_fondo": 7.29,
+      "texto_sobre_blanco": 7.97,
+      "acento_sobre_blanco": 4.77,
+      "acento_sobre_tinta": 3.56,
+      "acento_sobre_fondo": 4.36,
+      "blanco_sobre_acento": 4.77
+     },
+     "icono_nombre": "caja-inventario",
+     "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 8l9-5 9 5v8l-9 5-9-5z\"/><path d=\"M3 8l9 5 9-5M12 13v8\"/></svg>"
+    },
+    {
+     "nivel": 3,
+     "acento": "#A86315",
+     "fondo": "#FAF3EB",
+     "texto": "#76460F",
+     "contraste": {
+      "texto_sobre_fondo": 7.19,
+      "texto_sobre_blanco": 7.91,
+      "acento_sobre_blanco": 4.71,
+      "acento_sobre_tinta": 3.6,
+      "acento_sobre_fondo": 4.28,
+      "blanco_sobre_acento": 4.71
+     },
+     "icono_nombre": "equilibrio",
+     "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3v18M7 21h10M3 7h18\"/><path d=\"M5 7l-2 6h4zM19 7l-2 6h4z\"/></svg>"
+    },
+    {
+     "nivel": 4,
+     "acento": "#B15E16",
+     "fondo": "#FAF2EB",
+     "texto": "#7B410F",
+     "contraste": {
+      "texto_sobre_fondo": 7.28,
+      "texto_sobre_blanco": 8.06,
+      "acento_sobre_blanco": 4.69,
+      "acento_sobre_tinta": 3.62,
+      "acento_sobre_fondo": 4.23,
+      "blanco_sobre_acento": 4.69
+     },
+     "icono_nombre": "calendario",
+     "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M3 10h18M8 3v4M16 3v4M8 15h3\"/></svg>"
+    },
+    {
+     "nivel": 5,
+     "acento": "#BA5817",
+     "fondo": "#FAF1EB",
+     "texto": "#843E10",
+     "contraste": {
+      "texto_sobre_fondo": 7.04,
+      "texto_sobre_blanco": 7.84,
+      "acento_sobre_blanco": 4.67,
+      "acento_sobre_tinta": 3.63,
+      "acento_sobre_fondo": 4.19,
+      "blanco_sobre_acento": 4.67
+     },
+     "icono_nombre": "moneda-banco",
+     "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 10l9-6 9 6M5 10v8M10 10v8M14 10v8M19 10v8M3 20h18\"/></svg>"
+    },
+    {
+     "nivel": 6,
+     "acento": "#C35118",
+     "fondo": "#FAF0EB",
+     "texto": "#883911",
+     "contraste": {
+      "texto_sobre_fondo": 7.09,
+      "texto_sobre_blanco": 7.95,
+      "acento_sobre_blanco": 4.66,
+      "acento_sobre_tinta": 3.64,
+      "acento_sobre_fondo": 4.15,
+      "blanco_sobre_acento": 4.66
+     },
+     "icono_nombre": "semilla-crecer",
+     "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 21v-9M12 12c0-4 3-6 7-6 0 4-3 6-7 6zM12 15c0-3-2-5-6-5 0 3 2 5 6 5z\"/></svg>"
+    },
+    {
+     "nivel": 7,
+     "acento": "#CC4919",
+     "fondo": "#FAEFEB",
+     "texto": "#883111",
+     "contraste": {
+      "texto_sobre_fondo": 7.46,
+      "texto_sobre_blanco": 8.42,
+      "acento_sobre_blanco": 4.63,
+      "acento_sobre_tinta": 3.66,
+      "acento_sobre_fondo": 4.1,
+      "blanco_sobre_acento": 4.63
+     },
+     "icono_nombre": "edificio-sas",
+     "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 21V5l8-2v18M12 8h8v13M2 21h20M7 9h2M7 13h2M7 17h2M15 12h2M15 16h2\"/></svg>"
+    }
+   ]
+  }
+ },
+ "daltonismo": {
+  "metodo": "Simulación Machado 2009 severidad 1, distancia CIE Lab (dE76) entre acentos de las dos rutas. Umbral útil: dE>=15.",
+  "resultado": {
+   "protan": {
+    "min_deltaE_entre_rutas_cualquier_nivel": 39.5,
+    "par_mas_cercano": {
+     "dependencia": 0,
+     "empresa": 7
+    },
+    "min_deltaE_mismo_nivel": 47.8
+   },
+   "deutan": {
+    "min_deltaE_entre_rutas_cualquier_nivel": 51,
+    "par_mas_cercano": {
+     "dependencia": 0,
+     "empresa": 0
+    },
+    "min_deltaE_mismo_nivel": 51
+   },
+   "tritan": {
+    "min_deltaE_entre_rutas_cualquier_nivel": 47.5,
+    "par_mas_cercano": {
+     "dependencia": 7,
+     "empresa": 0
+    },
+    "min_deltaE_mismo_nivel": 49.4
+   }
+  },
+  "refuerzo_no_color": "Forma de insignia (círculo vs hexágono), icono propio por nivel, número visible, patrón de línea (puntos vs muescas) y etiqueta de ruta en texto."
+ },
+ "rediseno": {
+  "tarjeta_de_nivel": [
+   "Número: insignia de 40 px con el número del nivel; círculo en Relación de dependencia y hexágono en Empresa propia (la forma identifica la ruta aunque no se vea el color).",
+   "Icono propio por nivel (24x24, trazo 2 px) al lado del título; el icono nunca sustituye al número ni al texto.",
+   "Colapsada: insignia, icono, título en una línea, rango en una línea corta (p. ej. 'Hasta USD 12.208 al año') y chip de estado. Nada más; altura 72 px.",
+   "Chip de estado con icono y texto: 'Hecho' (check), 'En curso' (punto sol + texto), 'Por empezar' (círculo vacío), 'Bloqueado suave' (candado, abre igual). Fondo suave del nivel, texto AA.",
+   "Barra de progreso de 8 px bajo el título, con acento del nivel sobre el fondo suave y etiqueta numérica '2 de 5 temas' (no solo color).",
+   "Abierta: objetivo en una frase, 3 a 5 temas con viñetas, caja 'Ejemplo con tu sueldo' (cifra en tabular-nums), parámetros con sello verificado / sin verificar y botón de 48 px. Un solo bloque abierto a la vez en 390 px."
+  ],
+  "camino_entre_niveles": [
+   "Línea vertical de 4 px a la izquierda que une las insignias: sólida en el acento del nivel hecho, punteada en gris para los que faltan; en la ruta de empresa la línea lleva muescas cuadradas y en dependencia puntos redondos.",
+   "El cambio de color entre niveles es gradual dentro de la familia; entre el nivel 3 y 4 de dependencia (se supera la base) se pone un hito con bandera y la etiqueta 'Aquí empieza el impuesto'."
+  ],
+  "jerarquia": [
+   "1) Título del nivel (Nunito 800, 18 px, tinta) 2) rango o cifra clave (700, 15 px, texto del nivel) 3) cuerpo (400-600, 15 px, tinta-suave) 4) chip y sellos (12 px, siempre con icono).",
+   "Máximo una familia de color por pantalla: acento de ruta para estructura, verde de marca solo para acciones, sol solo para 'en curso' y foco; los estados bien/atención/peligro no se reutilizan como color de nivel."
+  ]
+ },
+ "fallos": []
+}

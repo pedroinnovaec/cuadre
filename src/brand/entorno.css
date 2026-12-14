@@ -1,0 +1,30 @@
+/*
+ * Entorno «Mi negocio» (empresa propia): otro color en toda la app.
+ * Marino y azul quedan para «Con sueldo». Aquí: naranja profundo y ámbar sobre carbón cálido, papel con tinte cálido.
+ * Se activa con data-entorno="empresa" en <html>. Los pares se verifican en scripts/contraste.mjs (prefijo «Entorno»).
+ * Los estados (verde, rojo) y el naranja de acción no cambian.
+ */
+html[data-entorno='empresa'] {
+  --marino: #8A3700;            /* estructura: enlaces, botón secundario, nav activa (blanco 7,7:1) */
+  --marino-oscuro: #7A3000;
+  --marino-fondo: #FCEBD6;
+  --tinta: #2B1708;             /* carbón cálido: 15:1 sobre papel */
+  --tinta-suave: #5E4128;
+  --papel: #FFF7EC;
+  --linea: #EBD5BA;
+  --linea-fuerte: #9A6F44;      /* bordes de campo ≥ 3:1 sobre blanco */
+  --naranja-fondo: #FFEBD2;
+  --cab-a: #7A3000;             /* cabecera, hero y tarjeta «Calcula»: #7A3000 a #B34600 */
+  --cab-b: #B34600;
+  --clave: #FDB731;             /* ámbar: el naranja de acción no se lee sobre naranja quemado */
+  --velo: rgb(43 23 8 / .5);
+  --sombra-color: 90 40 0;
+  --cuadricula-color: 230 140 40;
+  --nav-barra: #B34600;          /* barra de la pestaña activa: 5,5:1 sobre blanco */
+}
+html[data-entorno='empresa'] .nav .activo::before { background: var(--nav-barra); }
+html[data-entorno='empresa'] .selector-entorno { background: rgb(0 0 0 / .25); }
+/* Crédito en «Mi negocio»: el naranja no alcanza 3:1 sobre #8A3700; se usa el ámbar de la marca. */
+html[data-entorno='empresa'] .cr-fija .cr-cuota { color: var(--clave); }
+html[data-entorno='empresa'] .cr-barra-int { background-color: var(--clave); }
+html[data-entorno='empresa'] .cr-leyenda i.int { background: var(--clave); }
